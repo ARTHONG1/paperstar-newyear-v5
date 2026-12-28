@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#fcf6e8" />
+    <title>두둥실, 나의 복주머니 · 종이별</title>
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="./assets/v5-BvHtyjuA.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/v5-CWhhT0Y4.css">
+  </head>
+  <body>
+    <main id="home">
+      <div class="badge"><span class="sun"></span> 종이별 　/　설날 미술관 　05</div>
+      <div class="folio">
+        <div class="hero">
+          <div class="mount"></div>
+          <img id="example" alt="색칠 예시" />
+          <div class="seal">새해<br />복</div>
+        </div>
+        <section>
+          <h1>두둥실,<br /><em>나의 복주머니</em></h1>
+          <p>종이 한 장이 통통한 비단 주머니로!</p>
+          <div class="pair tabs">
+            <button id="guided">1쪽 · 해님 색칠</button><button id="free">2쪽 · 자유 그림</button>
+          </div>
+          <p id="intro"></p>
+          <button class="main" id="draw">그림판 열기</button>
+          <div class="pair">
+            <button id="scan">카메라 켜기</button><button id="photo">종이 사진 읽기</button>
+          </div>
+          <input id="file" type="file" accept="image/*" hidden /><button id="demo">
+            예시로 부풀려 보기　→
+          </button>
+          <a href="./packs/sunrise-v5/sheet.pdf" target="_blank" rel="noopener"
+            >A4 활동지 받기 · 2쪽 PDF</a
+          >
+          <p class="fine">그림과 사진은 이 기기에서만 읽어요. 카메라는 Safari나 Chrome에서 열어 주세요.</p>
+          <p id="note" role="alert"></p>
+        </section>
+      </div>
+    </main>
+    <div id="desk" hidden></div>
+    <div id="play" hidden>
+      <header>
+        <button id="exit">다음 작품</button><b id="title">두둥실</b
+        ><button id="save">작품 저장</button>
+      </header>
+      <div id="field">
+        <video id="camera" playsinline muted hidden></video><canvas id="sky"></canvas
+        ><canvas id="model" aria-label="손으로 돌려보는 비단 두루주머니"></canvas
+        ><canvas id="fx"></canvas>
+        <div id="tokens"></div>
+        <div id="pause" hidden></div>
+      </div>
+      <div id="panel">
+        <strong role="status" id="story"></strong><button id="go" class="main"></button>
+        <div id="views">
+          <button data-angle="0">정면</button><button data-angle="45">45°</button
+          ><button data-angle="90">옆면</button><button id="again">다시 부풀리기</button>
+        </div>
+        <div class="pair">
+          <button id="wish" aria-expanded="false" hidden>소원 펼치기</button
+          ><button id="detach" hidden>카메라 끄고 계속</button>
+        </div>
+      </div>
+      <div id="scroll" hidden>
+        <b>나의 새해 소원</b><canvas id="message" width="896" height="112"></canvas
+        ><button id="fold">소원 접기</button>
+      </div>
+    </div>
+    <dialog id="confirm">
+      <h2>다음 작품을 시작할까요?</h2>
+      <p>지금 그림과 소원은 이 화면에서 지워져요. 저장한 파일은 남아요.</p>
+      <div class="pair">
+        <button id="stay">계속 놀기</button><button id="erase" class="main">지우고 나가기</button>
+      </div>
+    </dialog>
+    <dialog id="export">
+      <h2>내 작품 간직하기</h2>
+      <p>카메라 화면, 이름 칸과 소원 칸은 저장하지 않아요.</p>
+      <label><input type="checkbox" id="include" /> 내 그림도 넣기</label>
+      <p class="fine">
+        체크하지 않으면 그림 대신 오방색 비단이 보여요. 그림 안에 쓴 글씨도 함께 들어가니 꼭
+        확인해요.
+      </p>
+      <div class="pair">
+        <button id="still">그림 저장</button><button class="main" id="clip">6초 영상</button>
+      </div>
+      <p id="progress" role="status"></p>
+      <a id="download" hidden>한 번 더 내려받기</a><button id="closeSave">돌아가기</button>
+    </dialog>
+  </body>
+</html>
